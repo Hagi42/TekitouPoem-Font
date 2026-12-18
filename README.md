@@ -28,10 +28,7 @@ This font was created by **Hagi42** and is distributed under the independent cre
 ペイントソフトなどで字を装飾したり変形させるのはもちろんOKです。Webフォント化もOKです。
 
 #### 更新情報
-2025/04/01 GitHubリポジトリ作成  
-2023/05/27 Boothで配布開始  
-
-ここまでの更新情報と作者のポエムはこちらなどから確認できます。  
+ここまでの更新情報はこちらから確認できます。  
 [https://cktrc.com/tekitoupoem-font/](https://cktrc.com/tekitoupoem-font/)
 
 #### 著作者
